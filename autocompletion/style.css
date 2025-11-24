@@ -1,0 +1,133 @@
+/* --- GLOBAL --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    color: #333;
+}
+
+/* --- HEADER --- */
+header {
+    width: 100%;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* --- SEARCH BAR --- */
+.search-container {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.search-container form {
+    display: flex;
+    width: 400px;
+}
+
+.search-container input[type="text"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 25px 0 0 25px;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-container input[type="text"]:focus {
+    border-color: #4285f4;
+}
+
+.search-container button {
+    padding: 12px 20px;
+    border: none;
+    background: #4285f4;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 25px 25px 0;
+    font-size: 16px;
+}
+
+.search-container button:hover {
+    background: #3367d6;
+}
+
+/* --- SUGGESTIONS --- */
+#suggestion-list {
+    width: 400px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-top: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 56px;
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+}
+
+#suggestion-list li {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+#suggestion-list li:last-child {
+    border-bottom: none;
+}
+
+#suggestion-list li a {
+    text-decoration: none;
+    color: #333;
+}
+
+#suggestion-list li a:hover {
+    color: #4285f4;
+}
+
+/* Séparateur entre "commence par" et "contient" */
+.separator {
+    background: #f0f0f0;
+    text-align: center;
+    font-size: 14px;
+    padding: 5px;
+    color: #777;
+}
+
+/* --- PAGE CONTENT --- */
+main {
+    margin-top: 80px;
+    text-align: center;
+}
+#suggestion-list {
+    position: absolute;
+    top: 56px;
+    width: 400px;
+    background: #fff;
+    border: 1px solid #ddd;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 0 0 10px 10px;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+#suggestion-list li {
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+#suggestion-list li a {
+    text-decoration: none;
+    color: #333;
+}
+
+#suggestion-list li a:hover {
+    color: #4285f4;
+}
